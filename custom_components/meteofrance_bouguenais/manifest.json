@@ -1,0 +1,10 @@
+{
+  "domain": "meteofrance_bouguenais",
+  "name": "Météo-France Bouguenais",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://confluence-meteofrance.atlassian.net/wiki/spaces/OpenDataMeteoFrance/pages/853639294/API+Cibl+e+Obs+FR",
+  "issue_tracker": "https://github.com/",
+  "iot_class": "cloud_polling",
+  "version": "0.1.0"
+}

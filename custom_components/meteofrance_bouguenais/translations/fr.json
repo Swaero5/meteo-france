@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Météo-France Bouguenais",
+        "description": "Saisissez l'Application ID Météo-France (valeur après « Authorization: Basic » dans la commande cURL du portail). Le jeton Bearer temporaire n'est pas accepté ici.",
+        "data": {
+          "application_id": "Application ID Météo-France"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Connexion impossible ou abonnement DPObs non actif. Vérifiez l'Application ID et l'accès à l'API.",
+      "invalid_auth": "Identifiant d'application Météo-France invalide."
+    },
+    "abort": {
+      "already_configured": "Cette station est déjà configurée."
+    }
+  }
+}
